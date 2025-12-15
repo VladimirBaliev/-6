@@ -1,0 +1,14 @@
+{
+  "name": "c6-calculator",
+  "version": "1.0.0",
+  "description": "Браузерный калькулятор",
+  "scripts": {},
+  "keywords": [
+    "calculator",
+    "html",
+    "static"
+  ],
+  "author": "",
+  "license": "MIT"
+}
+
